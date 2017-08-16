@@ -46,7 +46,6 @@ Ever wonder how much a "lifetime supply" of your favorite snack is? Wonder no mo
 * Pass the radius to the function.
 * Calculate the circumference based on the radius, and output "The circumference is NN".
 * Create a function called calcArea:
-
 * Pass the radius to the function.
 * Calculate the area based on the radius, and output "The area is NN".
 
