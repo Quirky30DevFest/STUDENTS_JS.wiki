@@ -1,10 +1,9 @@
-Welcome to the STUDENTS_JS wiki!
 
 Welcome to the Javascript_Exercise wiki!
 
-# Exercises: Functions,These exercises are based on the variables exercises, 
+# Exercises: 
 
-NO GOOGLING GUYS PRACTICE WHAT YOU'VE LEARNED ON SOLO LEARN AND codecademy.
+NO GOOGLING GUYS PRACTICE WHAT YOU'VE LEARNED ON SOLO LEARN AND CODECADEMY.
 
 Good luck :-)
 
